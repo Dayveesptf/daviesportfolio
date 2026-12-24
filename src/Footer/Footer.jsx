@@ -1,21 +1,14 @@
-import React from 'react'
 import { FaLinkedin, FaInstagram, FaGithub } from "react-icons/fa6";
+import { Link } from "react-router-dom";
 
-const Footer = () => {
+export default function Footer() {
   return (
-<div className='bg-gray-950 mt-10'>
-      <div className='px-4 pt-16 mx-auto sm:max-w-xl md:max-w-full lg:max-w-screen-xl md:px-24 lg:px-4'>
-        <a href="mailto:dtechservices2@gmail.com" className='md:text-lg text-base hover:text-gray-500 text-white'>dtechservices2@gmail.com</a>
-        <div className='flex flex-col justify-between pt-5 pb-10 border-t border-gray-800 sm:flex-row mt-4'>
-          <p className='text-sm text-gray-50'><span className='text-lg text-gra-300'>© </span>Copyright 2025 | All right reserved.</p>
-          <div className='flex items-center mt-4 space-x-4 sm:m-0'>
-            <a href="https://www.instagram.com/dtech.services?igsh=Y3VODJsN3oza2dy&utm_source=qr" className='text-gray-500 transition-all duration-300 hover:text-white'><FaInstagram className='h-6 w-6'/></a>
-            <a href="https://www.linkedin.com/in/davies-david-7a461a257?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app" className='text-gray-500 transition-all duration-300 hover:text-white'><FaLinkedin className='h-6 w-6'/></a>
-            <a href="https://github.com/Dayveesptf" className='text-gray-500 transition-all duration-300 hover:text-white'><FaGithub className='h-6 w-6'/></a>
-          </div>
-        </div>
+    <footer className="site-footer">
+      <div className="footer-main">
+        <div><Link to="/" className="footer-brand">DAVIES<span>/</span></Link><p>Thoughtful code. Distinctive experiences.</p></div>
+        <div className="footer-right"><span>HAVE A GOOD ONE? LET'S TALK.</span><a href="mailto:dtechservices2@gmail.com">dtechservices2@gmail.com ↗</a><div className="footer-socials"><a href="https://github.com/Dayveesptf" target="_blank" rel="noreferrer" aria-label="GitHub"><FaGithub /></a><a href="https://www.linkedin.com/in/davies-david-7a461a257" target="_blank" rel="noreferrer" aria-label="LinkedIn"><FaLinkedin /></a><a href="https://www.instagram.com/dtech.services" target="_blank" rel="noreferrer" aria-label="Instagram"><FaInstagram /></a></div></div>
       </div>
-    </div>  )
+      <div className="footer-bottom"><span>© {new Date().getFullYear()} DAVIES DAVID EGHOSA</span><span>DESIGNED WITH INTENT <i>✳</i></span><Link to="/">BACK TO TOP ↑</Link></div>
+    </footer>
+  );
 }
-
-export default Footer
